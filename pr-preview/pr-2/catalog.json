@@ -162,7 +162,7 @@
       "behavior trees"
     ],
     "status": "active",
-    "last_commit": "2026-11-26",
+    "last_commit": "2026-12-04",
     "branch": "humble"
   },
   {
@@ -230,7 +230,7 @@
       "collision avoidance"
     ],
     "status": "active",
-    "last_commit": "2026-11-21",
+    "last_commit": "2026-12-05",
     "branch": "main"
   },
   {
@@ -365,7 +365,7 @@
       "controllers"
     ],
     "status": "active",
-    "last_commit": "2026-11-30",
+    "last_commit": "2026-12-06",
     "branch": "master"
   },
   {
@@ -391,7 +391,7 @@
       "firmware"
     ],
     "status": "active",
-    "last_commit": "2026-11-30",
+    "last_commit": "2026-12-07",
     "branch": "master"
   },
   {
@@ -434,7 +434,7 @@
       "bridge"
     ],
     "status": "active",
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-06",
     "branch": "ros2"
   },
   {
@@ -457,7 +457,7 @@
       "uxrce-dds"
     ],
     "status": "active",
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-07",
     "branch": "main"
   },
   {
@@ -481,7 +481,7 @@
       "blueboat"
     ],
     "status": "active",
-    "last_commit": "2026-11-28",
+    "last_commit": "2026-12-04",
     "branch": "master"
   },
   {
@@ -549,7 +549,7 @@
       "slam backend"
     ],
     "status": "active",
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-02",
     "branch": "develop"
   },
   {
@@ -572,7 +572,7 @@
       "behavior tree"
     ],
     "status": "active",
-    "last_commit": "2026-11-27",
+    "last_commit": "2026-12-05",
     "branch": "main"
   },
   {
@@ -660,7 +660,7 @@
       "python"
     ],
     "status": "active",
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-04",
     "branch": "main"
   },
   {
@@ -769,7 +769,7 @@
       "vio",
       "msckf"
     ],
-    "status": "active",
+    "status": "quiet",
     "last_commit": "2025-11-30",
     "branch": "master"
   },
@@ -792,7 +792,7 @@
       "lidar"
     ],
     "status": "active",
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-05",
     "branch": "ros2"
   },
   {
@@ -814,7 +814,7 @@
       "rectification"
     ],
     "status": "active",
-    "last_commit": "2026-11-04",
+    "last_commit": "2026-12-03",
     "branch": "rolling"
   },
   {
@@ -837,7 +837,7 @@
       "post-processing"
     ],
     "status": "active",
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-04",
     "branch": "master"
   },
   {
@@ -890,7 +890,7 @@
       "cuda"
     ],
     "status": "active",
-    "last_commit": "2026-11-19",
+    "last_commit": "2026-12-03",
     "branch": "main"
   },
   {
@@ -912,7 +912,7 @@
       "uuv",
       "noetic"
     ],
-    "status": "quiet",
+    "status": "dormant",
     "last_commit": "2023-12-04",
     "branch": "master"
   },
@@ -1143,7 +1143,7 @@
       "ros_gz"
     ],
     "status": "active",
-    "last_commit": "2026-11-27",
+    "last_commit": "2026-12-07",
     "branch": "main"
   },
   {
@@ -1163,7 +1163,7 @@
       "gazebo"
     ],
     "status": "active",
-    "last_commit": "2026-11-26",
+    "last_commit": "2026-12-03",
     "branch": "ros2"
   },
   {
@@ -1508,7 +1508,7 @@
       "official"
     ],
     "status": "active",
-    "last_commit": "2026-08-20",
+    "last_commit": "2026-12-01",
     "branch": "main"
   },
   {
@@ -1751,7 +1751,7 @@
       "fls"
     ],
     "status": "active",
-    "last_commit": "2026-10-27",
+    "last_commit": "2026-12-04",
     "branch": "ros2-jazzy"
   },
   {
@@ -2035,7 +2035,7 @@
     ],
     "note": "A merge request on the WHOI GitLab adds ROS 2 (Humble and Jazzy) support; check the documentation for its release status.",
     "status": "active",
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-03",
     "branch": "devel"
   },
   {
@@ -2059,7 +2059,7 @@
       "moos"
     ],
     "status": "active",
-    "last_commit": "2026-11-20",
+    "last_commit": "2026-12-07",
     "branch": "3.0"
   },
   {
@@ -2082,7 +2082,7 @@
       "acoustic"
     ],
     "status": "active",
-    "last_commit": "2026-11-04",
+    "last_commit": "2026-12-03",
     "branch": "5.0"
   },
   {
@@ -2104,7 +2104,7 @@
       "wireless"
     ],
     "status": "active",
-    "last_commit": "2026-11-24",
+    "last_commit": "2026-11-30",
     "branch": "rolling"
   },
   {
@@ -2125,7 +2125,7 @@
       "web ui"
     ],
     "status": "active",
-    "last_commit": "2026-11-28",
+    "last_commit": "2026-12-04",
     "branch": "ros2"
   },
   {
@@ -2188,7 +2188,7 @@
       "mcap"
     ],
     "status": "active",
-    "last_commit": "2026-11-30",
+    "last_commit": "2026-12-04",
     "branch": "rolling"
   },
   {
@@ -2210,7 +2210,7 @@
       "file format"
     ],
     "status": "active",
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-03",
     "branch": "main"
   },
   {
@@ -2252,7 +2252,7 @@
       "tuning"
     ],
     "status": "active",
-    "last_commit": "2026-11-28",
+    "last_commit": "2026-12-07",
     "branch": "main"
   },
   {
@@ -2271,7 +2271,7 @@
       "visualization"
     ],
     "status": "active",
-    "last_commit": "2026-11-27",
+    "last_commit": "2026-12-02",
     "branch": "rolling"
   },
   {
@@ -2293,7 +2293,7 @@
       "web"
     ],
     "status": "active",
-    "last_commit": "2026-11-25",
+    "last_commit": "2026-12-04",
     "branch": "develop"
   },
   {
@@ -2336,7 +2336,7 @@
       "pilot"
     ],
     "status": "active",
-    "last_commit": "2026-11-29",
+    "last_commit": "2026-12-07",
     "branch": "master"
   },
   {
@@ -2440,7 +2440,7 @@
       "simulators"
     ],
     "status": "active",
-    "last_commit": "2026-11-26",
+    "last_commit": "2026-12-03",
     "branch": "main"
   }
 ]
