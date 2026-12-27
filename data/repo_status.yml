@@ -324,6 +324,9 @@ repos:
   https://github.com/xsenssupport/Xsens_MTi_ROS_Driver_and_Ntrip_Client:
     branch: main
     last_commit: '2026-02-02'
+  https://github.com/zbl1998-sdjn/rov-fiber-tether-tools:
+    branch: main
+    last_commit: '2026-12-26'
   https://gitlab.com/ternaris/rosbags:
     branch: master
     last_commit: '2026-10-20'

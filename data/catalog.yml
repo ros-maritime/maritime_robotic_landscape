@@ -1038,6 +1038,16 @@ packages:
     description: Command, control, and mission review software of the LSTS toolchain (IMC protocol).
     tags: [c2, mission review, imc]
 
+  - name: Fiber tether calculators
+    repo: https://github.com/zbl1998-sdjn/rov-fiber-tether-tools
+    url: https://www.fiberopticlinks.com/tools/
+    category: tools
+    ros: [none]
+    vehicles: [rov]
+    maintainer: OPTYRON (supplier of fiber spools and transceivers)
+    description: JavaScript calculators (MIT license, no dependencies) for planning a tethered dive, including tether drag from water flow and bends, tether length, and battery range. The results name the maintainer's parts, but you can enter your own cable and vehicle.
+    tags: [tether, drag, fiber, planning]
+
   - name: industrial_ci
     repo: https://github.com/ros-industrial/industrial_ci
     category: tools
