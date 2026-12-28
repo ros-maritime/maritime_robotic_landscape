@@ -140,7 +140,7 @@
       "visual odometry"
     ],
     "status": "active",
-    "last_commit": "2026-12-20",
+    "last_commit": "2026-12-21",
     "branch": "main"
   },
   {
@@ -162,7 +162,7 @@
       "behavior trees"
     ],
     "status": "active",
-    "last_commit": "2026-12-18",
+    "last_commit": "2026-12-23",
     "branch": "humble"
   },
   {
@@ -252,7 +252,7 @@
       "non-ros"
     ],
     "status": "active",
-    "last_commit": "2026-11-04",
+    "last_commit": "2026-12-22",
     "branch": "master"
   },
   {
@@ -365,7 +365,7 @@
       "controllers"
     ],
     "status": "active",
-    "last_commit": "2026-12-19",
+    "last_commit": "2026-12-27",
     "branch": "master"
   },
   {
@@ -391,7 +391,7 @@
       "firmware"
     ],
     "status": "active",
-    "last_commit": "2026-12-19",
+    "last_commit": "2026-12-27",
     "branch": "master"
   },
   {
@@ -434,7 +434,7 @@
       "bridge"
     ],
     "status": "active",
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-26",
     "branch": "ros2"
   },
   {
@@ -457,7 +457,7 @@
       "uxrce-dds"
     ],
     "status": "active",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-27",
     "branch": "main"
   },
   {
@@ -481,7 +481,7 @@
       "blueboat"
     ],
     "status": "active",
-    "last_commit": "2026-12-18",
+    "last_commit": "2026-12-21",
     "branch": "master"
   },
   {
@@ -549,7 +549,7 @@
       "slam backend"
     ],
     "status": "active",
-    "last_commit": "2026-12-20",
+    "last_commit": "2026-12-28",
     "branch": "develop"
   },
   {
@@ -572,7 +572,7 @@
       "behavior tree"
     ],
     "status": "active",
-    "last_commit": "2026-12-18",
+    "last_commit": "2026-12-23",
     "branch": "main"
   },
   {
@@ -638,8 +638,8 @@
       "utm",
       "geoid"
     ],
-    "status": "quiet",
-    "last_commit": "2025-11-14",
+    "status": "active",
+    "last_commit": "2026-12-26",
     "branch": "main"
   },
   {
@@ -660,7 +660,7 @@
       "python"
     ],
     "status": "active",
-    "last_commit": "2026-12-04",
+    "last_commit": "2026-12-23",
     "branch": "main"
   },
   {
@@ -837,7 +837,7 @@
       "post-processing"
     ],
     "status": "active",
-    "last_commit": "2026-12-20",
+    "last_commit": "2026-12-26",
     "branch": "master"
   },
   {
@@ -1143,7 +1143,7 @@
       "ros_gz"
     ],
     "status": "active",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-26",
     "branch": "main"
   },
   {
@@ -1163,7 +1163,7 @@
       "gazebo"
     ],
     "status": "active",
-    "last_commit": "2026-12-18",
+    "last_commit": "2026-12-24",
     "branch": "ros2"
   },
   {
@@ -1577,7 +1577,7 @@
       "nmea"
     ],
     "status": "active",
-    "last_commit": "2026-10-18"
+    "last_commit": "2026-12-25"
   },
   {
     "name": "ublox_dgnss",
@@ -1598,7 +1598,7 @@
       "u-blox"
     ],
     "status": "active",
-    "last_commit": "2026-12-18",
+    "last_commit": "2026-12-27",
     "branch": "main"
   },
   {
@@ -1751,7 +1751,7 @@
       "fls"
     ],
     "status": "active",
-    "last_commit": "2026-12-04",
+    "last_commit": "2026-12-25",
     "branch": "ros2-jazzy"
   },
   {
@@ -2104,7 +2104,7 @@
       "wireless"
     ],
     "status": "active",
-    "last_commit": "2026-12-08",
+    "last_commit": "2026-12-23",
     "branch": "rolling"
   },
   {
@@ -2188,7 +2188,7 @@
       "mcap"
     ],
     "status": "active",
-    "last_commit": "2026-12-18",
+    "last_commit": "2026-12-24",
     "branch": "rolling"
   },
   {
@@ -2210,7 +2210,7 @@
       "file format"
     ],
     "status": "active",
-    "last_commit": "2026-12-17",
+    "last_commit": "2026-12-21",
     "branch": "main"
   },
   {
@@ -2252,7 +2252,7 @@
       "tuning"
     ],
     "status": "active",
-    "last_commit": "2026-12-20",
+    "last_commit": "2026-12-26",
     "branch": "main"
   },
   {
@@ -2271,7 +2271,7 @@
       "visualization"
     ],
     "status": "active",
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-24",
     "branch": "rolling"
   },
   {
@@ -2293,7 +2293,7 @@
       "web"
     ],
     "status": "active",
-    "last_commit": "2026-12-17",
+    "last_commit": "2026-12-22",
     "branch": "develop"
   },
   {
@@ -2336,7 +2336,7 @@
       "pilot"
     ],
     "status": "active",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-28",
     "branch": "master"
   },
   {
@@ -2440,7 +2440,7 @@
       "simulators"
     ],
     "status": "active",
-    "last_commit": "2026-12-17",
+    "last_commit": "2026-12-28",
     "branch": "main"
   }
 ]
